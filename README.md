@@ -118,7 +118,7 @@ The project was developed using:
 * **SQL Server Management Studio (SSMS)**
 * **T-SQL**
 * **Git & GitHub**
-* **Draw.io**
+* **Mermaid** (diagrams)
 * **CSV datasets**
 
 ---

@@ -39,3 +39,12 @@ datasets/
 The `BULK INSERT` statements in `scripts/bronze/proc_load_bronze.sql` use
 absolute paths. Update them to match your local directory before running
 the ETL.
+
+## Note on the last line
+
+`cust_info.csv` and `CUST_AZ12.csv` do not end with a line break, and their last
+line ends with an empty value. `BULK INSERT` skips that line, so one row is missing
+from each table. For `CUST_AZ12.csv`, this leaves one customer without a birthdate.
+
+To load every row, open both files in a text editor, add a line break at the end,
+and save them before running the ETL.
