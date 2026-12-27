@@ -138,7 +138,8 @@ sql-data-warehouse-project/
 │   ├── init_database.sql              # Creates the database and schemas
 │   ├── bronze/                        # Raw table definitions and data loading
 │   ├── silver/                        # Cleaned tables and transformation procedure
-│   └── gold/                          # Star schema views (dimensions and fact)
+│   ├── gold/                          # Star schema views and reporting views
+│   └── analytics/                     # Analysis queries on the Gold layer
 │
 ├── tests/                             # Quality checks for the Silver and Gold layers
 │
