@@ -126,29 +126,24 @@ The project was developed using:
 ## 📂 Repository Structure
 
 ```text
-data-warehouse-project/
+sql-data-warehouse-project/
 │
-├── datasets/                           # Raw CRM and ERP datasets
+├── datasets/                          # Source data notes
+│   └── readme.md                      # Where to get the CSV files (not stored in this repo)
 │
-├── docs/                               # Architecture and project documentation
-│   ├── etl.drawio                      # ETL process documentation
-│   ├── data_architecture.drawio        # Data warehouse architecture
-│   ├── data_catalog.md                 # Dataset and column descriptions
-│   ├── data_flow.drawio                # Data flow diagram
-│   ├── data_models.drawio              # Star schema and data models
-│   ├── naming-conventions.md           # Naming standards used in the project
+├── docs/                              # Project documentation
+│   └── data_catalog.md                # Dataset and column descriptions
 │
-├── scripts/                            # SQL scripts
-│   ├── bronze/                         # Raw data loading scripts
-│   ├── silver/                         # Data cleansing and transformation scripts
-│   ├── gold/                           # Analytical model creation scripts
+├── scripts/                           # SQL scripts
+│   ├── init_database.sql              # Creates the database and schemas
+│   ├── bronze/                        # Raw table definitions and data loading
+│   ├── silver/                        # Cleaned tables and transformation procedure
+│   └── gold/                          # Star schema views (dimensions and fact)
 │
-├── tests/                              # Data quality and validation scripts
+├── tests/                             # Quality checks for the Silver and Gold layers
 │
-├── README.md                           # Project documentation
-├── LICENSE                             # License information
-├── .gitignore                          # Git ignored files
-└── requirements.txt                    # Project requirements
+├── README.md                          # Project documentation
+└── LICENSE                            # License information
 ```
 
 ---
