@@ -38,7 +38,7 @@ The Gold Layer is the business-level data representation, structured to support 
 | category_id         | NVARCHAR(50)  | A unique identifier for the product's category, linking to its high-level classification.     |
 | category            | NVARCHAR(50)  | The broader classification of the product (e.g., Bikes, Components) to group related items.  |
 | subcategory         | NVARCHAR(50)  | A more detailed classification of the product within the category, such as product type.      |
-| maintenance_required| NVARCHAR(50)  | Indicates whether the product requires maintenance (e.g., 'Yes', 'No').                       |
+| maintenance         | NVARCHAR(50)  | Indicates whether the product requires maintenance (e.g., 'Yes', 'No').                       |
 | cost                | INT           | The cost or base price of the product, measured in monetary units.                            |
 | product_line        | NVARCHAR(50)  | The specific product line or series to which the product belongs (e.g., Road, Mountain).      |
 | start_date          | DATE          | The date when the product became available for sale or use, stored in|
@@ -60,3 +60,17 @@ The Gold Layer is the business-level data representation, structured to support 
 | sales_amount    | INT           | The total monetary value of the sale for the line item, in whole currency units (e.g., 25).   |
 | quantity        | INT           | The number of units of the product ordered for the line item (e.g., 1).                       |
 | price           | INT           | The price per unit of the product for the line item, in whole currency units (e.g., 25).      |
+
+---
+
+## Reporting Views
+
+These views build on the tables above and contain one row per customer or product with at least one dated order. Recency and age are calculated as of the latest order date in the data.
+
+### 4. **gold.report_customers**
+- **Purpose:** Provides customer details, segments, and KPIs for reporting.
+- **Main columns:** `customer_segment`, `age_group`, `recency_months`, `lifespan_months`, `total_orders`, `total_sales`, `average_order_value`, `average_monthly_spend`
+
+### 5. **gold.report_products**
+- **Purpose:** Provides product details, segments, and KPIs for reporting.
+- **Main columns:** `product_segment`, `recency_months`, `lifespan_months`, `total_orders`, `total_sales`, `average_selling_price`, `average_order_revenue`, `average_monthly_revenue`

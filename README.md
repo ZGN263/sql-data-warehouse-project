@@ -132,7 +132,11 @@ sql-data-warehouse-project/
 │   └── readme.md                      # Where to get the CSV files (not stored in this repo)
 │
 ├── docs/                              # Project documentation
-│   └── data_catalog.md                # Dataset and column descriptions
+│   ├── data_architecture.md           # Layers and design decisions
+│   ├── data_catalog.md                # Dataset and column descriptions
+│   ├── data_flow.md                   # Data flow from the sources to the Gold layer
+│   ├── data_model.md                  # Star schema diagram
+│   └── naming_conventions.md          # Naming rules used in the project
 │
 ├── scripts/                           # SQL scripts
 │   ├── init_database.sql              # Creates the database and schemas
