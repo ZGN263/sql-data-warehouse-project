@@ -65,7 +65,7 @@ flowchart LR
 
 1. `scripts/init_database.sql`
 2. Bronze: `ddl.bronze.SQL`, then `proc_load_bronze.SQL`, then `EXEC bronze.load_bronze`
-3. Silver: `ddl.silver.SQL`, then `proc_load_bronze.SQL` in the `silver` folder, then `EXEC silver.load_silver`
+3. Silver: `ddl.silver.SQL`, then `proc_load_silver.SQL`, then `EXEC silver.load_silver`
 4. Gold: `ddl_gold.sql`, then `report_customers.sql` and `report_products.sql`
 5. Checks in `tests/` and queries in `scripts/analytics/`
 
